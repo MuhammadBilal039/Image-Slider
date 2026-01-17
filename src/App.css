@@ -1,0 +1,82 @@
+body {
+  background: linear-gradient(90deg, #90ab8b, #5a7863, #3b4953);
+}
+
+h2 {
+  font-size: 40px;
+  text-align: center;
+  margin-top: 50px;
+  color: #fff;
+}
+
+.slider-container {
+  width: 100%;
+  height: 100vh;
+  margin: 30px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.card-slider {
+  width: 80%;
+  height: 400px;
+  margin: 20px auto;
+}
+
+.slider-cards {
+  width: 300px;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.4);
+  border-radius: 10px;
+  transition: all 0.5s ease-in-out;
+}
+
+.image-div {
+  width: 100%;
+  height: 80%;
+}
+
+.image-div img {
+  width: 80%;
+  transition: all 0.5s ease-in-out;
+}
+
+.slider-cards:hover img {
+  transform: scale(1.1);
+  transition: all 0.5s ease-in-out;
+}
+
+.slider-cards:hover {
+  transform: scale(1.02);
+  transition: all 0.5s ease-in-out;
+  box-shadow: 0px 0px 5px #5a7863;
+}
+
+.image-details {
+  width: 100%;
+  height: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.image-details h3 {
+  font-size: 23px;
+  padding-inline: 10px;
+}
+
+.image-details p {
+  font-size: 16px;
+  padding: 10px;
+}
+
+.image-details p span {
+  font-weight: bold;
+}
+
+.slick-slide > div {
+  margin: 0px 10px;
+}
